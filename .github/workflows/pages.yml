@@ -21,7 +21,7 @@ jobs:
       - name: Unzip the app
         run: |
           mkdir site
-          unzip -q FOXPIPO_v0_17_0.zip -d site
+          unzip -q FoxPipo_v0.18.0_Final.zip -d site
           rm -rf site/android site/.github site/tools
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
