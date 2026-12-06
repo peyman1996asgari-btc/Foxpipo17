@@ -1,4 +1,3 @@
-
 name: Deploy FOXPIPO to Pages
 on:
   push:
